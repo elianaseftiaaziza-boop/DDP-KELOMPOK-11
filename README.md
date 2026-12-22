@@ -4,8 +4,8 @@ Aplikasi pengatur antrean pasien berprioritas di klinik kampus. Pasien mengambil
 
 Proyek Akhir Dasar-Dasar Pemrograman, Kelas TI01, Kelompok 11 (LogicCare).
 
-**Tautan aplikasi:** [https://ddp-kelompok-11-simmamzc7qshadnag5djmr.streamlit.app/]
-## Fitur
+**Tautan aplikasi:** https://ddp-kelompok-11-hsyviszbaaxu8jpomwyti9.streamlit.app/
+
 1. Ambil nomor antrean (validasi nama, prioritas otomatis, posisi, estimasi tunggu)
 2. Cek nomor antrean
 3. Lihat antrean dan grafik jumlah pasien per layanan
