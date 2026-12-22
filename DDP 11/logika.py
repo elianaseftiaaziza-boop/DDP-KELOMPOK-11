@@ -1,6 +1,3 @@
-"""VERSI SEMENTARA agar app.py bisa dicoba. Diganti kode Reza, Akmal, Devina."""
-
-
 class Pasien:
     def __init__(self, nomor, nama, layanan, kategori):
         self.nomor = nomor
