@@ -3,7 +3,7 @@
 Aplikasi pengatur antrean pasien berprioritas di klinik kampus.
 Proyek Akhir Dasar-Dasar Pemrograman, STT Terpadu Nurul Fikri (Kelompok 11 - LogicCare, kelas TI01).
 
-**Tautan aplikasi:** https://ddp-kelompok-11-gd3wgy7e3jq6ssunpvwgnk.streamlit.app/
+**Tautan aplikasi:** https://ddp-kelompok-11-simmamzc7qshadnag5djmr.streamlit.app/
 
 ## Deskripsi
 
