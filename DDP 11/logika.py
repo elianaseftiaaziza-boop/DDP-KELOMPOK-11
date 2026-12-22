@@ -199,3 +199,4 @@ def laporan_ke_csv(baris):
             nilai.append(str(b[k]))
         teks = teks + ",".join(nilai) + "\n"
     return teks
+        
