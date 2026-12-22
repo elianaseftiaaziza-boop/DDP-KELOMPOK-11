@@ -40,6 +40,7 @@ def hitung_estimasi(jumlah_di_depan, durasi_rata2):
     return jumlah_di_depan * durasi_rata2
 
 
+
 # ---------------------------------------------------------------
 # class Pasien, PasienPrioritas, Antrean
 # ---------------------------------------------------------------
